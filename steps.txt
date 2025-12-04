@@ -1,0 +1,11 @@
+-Install, built and run MCP servers locally.
+-Go to github link https://github.com/modelcontextprotocol/servers
+-Click on OpenWeather(hyperlink)
+-get api key for OpenWeather by signing in.(created password- Swap@weather1)--> API_key= d7e204e2c6644774f0a104dff393d379
+-download from go.dev/dl for windows and install it on machine
+- Add path in system environment variable- 'C:\Program Files\Go'
+- clone the git :- git clone https://github.com/mschneider82/mcp-openweather.git
+- cd mcp-openweather
+- go build -o mcp-weather.exe
+- .\mcp-weather.exe
+- Keep the mcp server running and open another terminal, run python main.py
